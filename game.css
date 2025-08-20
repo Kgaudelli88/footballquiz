@@ -1,0 +1,52 @@
+#quiz-container, #score-container {
+  background-color: white;
+  width: 50%;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 8px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+h1 {
+    color: rgb(88, 88, 88);
+    text-align: center;
+    font-size: 50px;
+    text-justify: auto;
+
+}
+
+h2 {
+    color: red;
+    text-align: center;
+    font-size: 15px;
+    text-justify: auto;
+    font-weight: bold;
+}
+
+
+.btn-grid {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+
+}
+
+.btn:hover {
+    background: #222;
+    color: #fff;
+}
+
+body {
+    background: pink;
+}
+
+.correct {
+    background: green;
+}
+
+.incorrect{
+    background: red;
+}
